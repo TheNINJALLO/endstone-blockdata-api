@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
-project(endstone_blockdata VERSION 0.6.10 LANGUAGES CXX)
+project(endstone_blockdata VERSION 0.6.11 LANGUAGES CXX)
 
-set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 
@@ -23,8 +23,8 @@ option(ENDSTONE_BLOCKDATA_BUILD_TESTS "Build portable tests" ON)
 option(ENDSTONE_BLOCKDATA_BUILD_PLUGIN "Build the Endstone plugin wrapper" OFF)
 option(ENDSTONE_BLOCKDATA_BUILD_PYTHON "Build portable pybind11 bindings" OFF)
 option(ENDSTONE_BLOCKDATA_BUILD_LIVE_PYTHON "Build live Endstone Python bridge" ON)
-option(ENDSTONE_BLOCKDATA_BUILD_NATIVE_2645 "Build exact BDS 26.65-family adapter" ON)
-set(ENDSTONE_BDS_BUILD "1.26.65" CACHE STRING "Exact supported BDS build")
+option(ENDSTONE_BLOCKDATA_BUILD_NATIVE_2645 "Build exact BDS 26.70-family adapter" ON)
+set(ENDSTONE_BDS_BUILD "1.26.70" CACHE STRING "Exact supported BDS build")
 string(REPLACE "." "_" ENDSTONE_BDS_BUILD_FILE "${ENDSTONE_BDS_BUILD}")
 if(DEFINED ENDSTONE_CONAN_BDS_BUILD AND
    NOT ENDSTONE_CONAN_BDS_BUILD STREQUAL ENDSTONE_BDS_BUILD)
@@ -49,16 +49,16 @@ configure_file(include/version.h.in ${CMAKE_CURRENT_BINARY_DIR}/include/version.
 
 if(ENDSTONE_BLOCKDATA_BUILD_PLUGIN)
     if(WIN32)
-        message(FATAL_ERROR "BDS 1.26.65 storage hooks are currently qualified only for Linux x86-64")
+        message(FATAL_ERROR "BDS 1.26.70 storage hooks are currently qualified only for Linux x86-64")
     endif()
     if(NOT DEFINED ENDSTONE_CONAN_BDS_BUILD)
         message(FATAL_ERROR
             "ENDSTONE_CONAN_BDS_BUILD is missing; configure the exact plugin with this project's Conan toolchain")
     endif()
-    if(ENDSTONE_BDS_BUILD STREQUAL "1.26.65")
-        set(ENDSTONE_EXACT_TAG "v0.11.16")
+    if(ENDSTONE_BDS_BUILD STREQUAL "1.26.70")
+        set(ENDSTONE_EXACT_TAG "v0.11.17")
     else()
-        message(FATAL_ERROR "The exact adapter supports only BDS 1.26.65 with Endstone v0.11.16")
+        message(FATAL_ERROR "The exact adapter supports only BDS 1.26.70 with Endstone v0.11.17")
     endif()
     string(REGEX REPLACE "^v" "" ENDSTONE_EXACT_VERSION "${ENDSTONE_EXACT_TAG}")
 
@@ -76,7 +76,7 @@ if(ENDSTONE_BLOCKDATA_BUILD_PLUGIN)
     find_package(magic_enum REQUIRED)
     find_package(Microsoft.GSL REQUIRED)
     find_package(nlohmann_json REQUIRED)
-    find_package(raknet REQUIRED)
+    find_package(fmt REQUIRED)
     find_package(replxx REQUIRED)
     find_package(sentry REQUIRED)
     find_package(spdlog REQUIRED)
@@ -110,7 +110,7 @@ if(ENDSTONE_BLOCKDATA_BUILD_PLUGIN)
         string(FIND "${ENDSTONE_RESULT_H_CONTENT}" "${ENDSTONE_RESULT_ERROR_FORMAT}" ENDSTONE_RESULT_ERROR_FORMAT_INDEX)
         string(FIND "${ENDSTONE_RESULT_H_CONTENT}" "${ENDSTONE_RESULT_ERROR_MESSAGE}" ENDSTONE_RESULT_ERROR_MESSAGE_INDEX)
         if(ENDSTONE_RESULT_ERROR_FORMAT_INDEX EQUAL -1 AND ENDSTONE_RESULT_ERROR_MESSAGE_INDEX EQUAL -1)
-            message(FATAL_ERROR "Endstone v0.11.16 result.h no longer contains the expected std::error_code format expression")
+            message(FATAL_ERROR "Endstone v0.11.17 result.h no longer contains the expected std::error_code format expression")
         endif()
         string(REPLACE "${ENDSTONE_RESULT_ERROR_FORMAT}" "${ENDSTONE_RESULT_ERROR_MESSAGE}" ENDSTONE_RESULT_H_CONTENT "${ENDSTONE_RESULT_H_CONTENT}")
         file(WRITE "${endstone_SOURCE_DIR}/src/bedrock/platform/result.h" "${ENDSTONE_RESULT_H_CONTENT}")
@@ -178,12 +178,12 @@ if(ENDSTONE_BLOCKDATA_BUILD_PLUGIN)
                 ENDSTONE_PLAYER_SAFE_RETURN_INDEX)
             if(ENDSTONE_PLAYER_SAFE_RETURN_INDEX EQUAL -1)
                 message(FATAL_ERROR
-                    "Endstone v0.11.16 player.cpp no longer matches the validated Windows link patch")
+                    "Endstone v0.11.17 player.cpp no longer matches the validated Windows link patch")
             endif()
         endif()
     else()
         message(FATAL_ERROR
-            "Endstone v0.11.16 player.cpp was not found for the Windows link patch")
+            "Endstone v0.11.17 player.cpp was not found for the Windows link patch")
     endif()
     # END BlockData Windows player.cpp link fix
 
@@ -261,7 +261,7 @@ if(ENDSTONE_BLOCKDATA_BUILD_PLUGIN)
         magic_enum::magic_enum
         Microsoft.GSL::GSL
         nlohmann_json::nlohmann_json
-        raknet::raknet
+        fmt::fmt-header-only
         replxx::replxx
         sentry::sentry
         spdlog::spdlog
