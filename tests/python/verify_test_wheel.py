@@ -39,7 +39,7 @@ EXPECTED_API_MODULES = {
     "endstone_blockdata/storage_item.py",
 }
 EXPECTED_RUNTIME_DEPENDENCIES = ["endstone>=0.11.11"]
-EXPECTED_VERSION = "0.6.10"
+EXPECTED_VERSION = "0.6.11"
 EXPECTED_BRIDGE = "_endstone_blockdata_live"
 SUPPORTED_TAGS = {
     "cp314-cp314-linux_x86_64": (".so", ".cpython-314-", b"\x7fELF"),
@@ -89,7 +89,7 @@ assert set(plugin_class.commands) == {{"bd"}}
 assert plugin_class.depend == []
 assert plugin_class.provides == ["blockdata_api"]
 _build_commands(copy.deepcopy(plugin_class.commands))
-_build_permissions(copy.deepcopy(plugin_class.permissions))
+_build_permissions(copy.deepcopy(plugin_class.permissions), None)
 plugin_class()
 bridge = importlib.import_module("endstone_blockdata_inspector._endstone_blockdata_live")
 assert {{"available", "capabilities", "capture", "capture_region", "apply"}} <= set(dir(bridge))
@@ -329,7 +329,7 @@ def verify(wheel: Path, *, structure_only: bool = False) -> None:
         if plugin_class.depend != EXPECTED_DEPENDENCIES:
             raise AssertionError(f"unexpected native dependencies: {plugin_class.depend}")
         _build_commands(copy.deepcopy(plugin_class.commands))
-        _build_permissions(copy.deepcopy(plugin_class.permissions))
+        _build_permissions(copy.deepcopy(plugin_class.permissions), None)
         plugin_class()
     else:
         verify_installed_runtime(wheel)

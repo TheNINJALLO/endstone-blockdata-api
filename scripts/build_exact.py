@@ -110,7 +110,7 @@ def main() -> int:
     log_file = diagnostics_dir / "exact-build.log"
     conan_home = root / ".conan2-ci" / args.platform
 
-    for directory in (build_dir, stage_dir, release_dir, diagnostics_dir, conan_home):
+    for directory in (build_dir, stage_dir, release_dir, diagnostics_dir):
         shutil.rmtree(directory, ignore_errors=True)
 
     cmake = require("cmake")

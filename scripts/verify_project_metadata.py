@@ -146,13 +146,13 @@ def main() -> int:
     supported_bds = source.get("supported_bds", [])
     endstone_tags = source.get("endstone_tags", [])
     if slug == "endstone-blockdata-api":
-        if supported_bds != ["1.26.65"]:
+        if supported_bds != ["1.26.70"]:
             failures.append(
-                f"BlockData exact BDS support must be ['1.26.65'], got {supported_bds!r}"
+                f"BlockData exact BDS support must be ['1.26.70'], got {supported_bds!r}"
             )
-        if endstone_tags != ["v0.11.16"]:
+        if endstone_tags != ["v0.11.17"]:
             failures.append(
-                f"BlockData exact Endstone support must be ['v0.11.16'], got {endstone_tags!r}"
+                f"BlockData exact Endstone support must be ['v0.11.17'], got {endstone_tags!r}"
             )
         workflow_bds = source.get("github_actions", {}).get("bds")
         if workflow_bds != supported_bds:
@@ -161,20 +161,20 @@ def main() -> int:
             )
         expected_archives = {
             "linux-x64": {
-                "version": "1.26.65.1",
-                "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.65.1.zip",
-                "sha256": "4443e58064f5fa96f3464ab46c20cd89b631f7117e4c94d327f48c4eb64f9969",
+                "version": "1.26.70.3",
+                "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip",
+                "sha256": "495b0440c31fe2eb721fe9a3c57144456dda202e70c464fac96dc501670560fb",
             },
             "windows-x64": {
-                "version": "1.26.65.1",
-                "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.65.1.zip",
-                "sha256": "c98b9824783b000b8a8d602e6f58467725316c8f635739b1e31998871995621e",
+                "version": "1.26.70.3",
+                "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.70.3.zip",
+                "sha256": "f6ab4f35d22a74bfe2cb578fe071d58a99ff37bda49baff455319dfd6a9cc82c",
             },
         }
         verified_archives = source.get("verified_bds_archives")
         if verified_archives != expected_archives:
             failures.append(
-                "verified BDS archive metadata does not match the exact 1.26.65.1 ABI inputs"
+                "verified BDS archive metadata does not match the exact 1.26.70.3 ABI inputs"
             )
     if len(supported_bds) != len(endstone_tags):
         failures.append("supported_bds and endstone_tags must have a one-to-one mapping")

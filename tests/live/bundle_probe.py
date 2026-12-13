@@ -8,7 +8,7 @@ from endstone.plugin import Plugin
 RESULT = Path(__RESULT_PATH__)
 MODE = Path(__MODE_PATH__)
 LOCATION = {"dimension": "Overworld", "x": 0, "y": 290, "z": 0}
-NAME = "Endstone 0.11.16 native qualification"
+NAME = "Endstone 0.11.17 native qualification"
 
 
 class Probe(Plugin):
@@ -35,7 +35,7 @@ class Probe(Plugin):
                 self.server.scheduler.run_task(self, self.check, delay=20)
                 return
             native = self.server.plugin_manager.get_plugin("blockdata_api")
-            assert native._get_description().version == bridge.__version__ == "0.6.10"
+            assert native._get_description().version == bridge.__version__ == "0.6.11"
             assert bridge.available(self.server)
             from bundle_probe_adapter import BlockDataAdapter
             antigrief = BlockDataAdapter()

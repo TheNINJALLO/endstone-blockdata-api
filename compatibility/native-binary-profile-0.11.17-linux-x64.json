@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "bds_package": "1.26.70.3",
+  "endstone": "0.11.17",
+  "platform": "linux-x64",
+  "endstone_commit": "8504e04d2660d616a33fbe0730419e357f27d840",
+  "native_adapter_qualified": false,
+  "images": {
+    "BdsOffsets": {
+      "filename": "bedrock_server",
+      "sha256": "99974bcda94f033a3b715e159a2b6b55da684a9fbe2eb9dfec1d4506f5ed46d7",
+      "size_bytes": 266257312,
+      "format": "ELF64",
+      "gnu_build_id": "4baada220fe756f36d97ab8fd4edd8c5875e6dbb",
+      "sites": [
+        {
+          "previous_address": "0xc4b0440",
+          "address": "0xc257940",
+          "file_offset": 203778368,
+          "bytes": "50c644240702488d742407e81000000058c3cccccccccccccccccccccccccccc",
+          "method": "instruction alignment and verified storage-core caller contract"
+        },
+        {
+          "previous_address": "0xc4b04b0",
+          "address": "0xc257960",
+          "file_offset": 203778400,
+          "bytes": "554157415641554154534883ec28488b47084885c00f84dc0100004889fb488b",
+          "method": "instruction alignment and verified storage-core caller contract"
+        },
+        {
+          "previous_address": "0xbc511f0",
+          "address": "0xbd147b0",
+          "file_offset": 198260656,
+          "bytes": "4157415641554154534883ec104989d44989f54889fb488b05cb940d04488d3d",
+          "method": "instruction alignment and verified storage-core caller contract"
+        },
+        {
+          "previous_address": "0xbc4fbc0",
+          "address": "0xbd13200",
+          "file_offset": 198255104,
+          "bytes": "4157415641554154534889fb488b42084885c00f84c1000000488b384885ff0f",
+          "method": "instruction alignment and verified storage-core caller contract"
+        },
+        {
+          "previous_address": "0xb540700",
+          "address": "0xaf2d070",
+          "file_offset": 183681136,
+          "bytes": "4157415641554154534989f64889fb4c8ba7200100004c8baf280100004d39ec",
+          "method": "instruction alignment and verified storage-core caller contract"
+        },
+        {
+          "previous_address": "0xbc2c360",
+          "address": "0xbcf5690",
+          "file_offset": 198133392,
+          "bytes": "534883ec204889f3488b4f1048894c2410488b571848895424184885d27431f0",
+          "method": "instruction alignment and verified storage-core caller contract"
+        }
+      ]
+    }
+  }
+}

@@ -1,3 +1,8 @@
+## 0.6.11 - Endstone 0.11.17 / Bedrock 26.70
+
+- Port exact storage/container hooks to BDS 1.26.70.3 and update Endstone APIs.
+- Qualify the Linux native provider and bundle wheel with live writes, full restart persistence and clean shutdown.
+
 ## 0.6.10 - Endstone 0.11.16 update
 
 - Target BDS 1.26.65.1 / runtime 26.65 and the exact Endstone 0.11.16 SDK/runtime.
@@ -26,7 +31,7 @@ Update the pinned SDK and exact native runtime for Endstone 0.11.14. Refresh nat
 
 Bundle and register the matching native provider from the inspector wheel; verify native checksums and matching versions. Test dependency loading with a real BDS startup and the AntiGrief 1.5.18 adapter. Keep the bridge's exception types local so malformed NBT raises the correct Python exception inside Endstone. Read native versions through the actual bound metadata method. The isolated bridge test now uses the same LLVM unwinder loaded by the actual Endstone host.
 
-## 0.6.5 — Endstone 0.11.12
+## 0.6.5 â€” Endstone 0.11.12
 
 - Update the SDK and native Endstone guards to 0.11.12; retain BDS 1.26.51.1, runtime 26.51, and CPython 3.14.
 - Refresh Endstone binary identities and private addresses where used; preserve exact runtime checks and historical 0.11.11 evidence.
@@ -37,7 +42,7 @@ Bundle and register the matching native provider from the inspector wheel; verif
 - Release the 1.26.51 / Endstone 0.11.11 compatibility preparation as source and a portable API wheel.
 - Native runtime qualification remains pending; see `RELEASE_NOTES.md`.
 
-## 0.6.4 — BDS 1.26.51 / Endstone 0.11.11
+## 0.6.4 â€” BDS 1.26.51 / Endstone 0.11.11
 
 - Select game 1.26.51, actual server package 1.26.51.1, and Endstone 0.11.11.
 - Raise command-wheel requirements to Endstone >=0.11.11 with no upper bound.

@@ -223,14 +223,14 @@ CompoundTag makeItemTag(int slot, const ItemStack &item) {
     if (!serialized.getCanPlaceOn().empty()) {
         ListTag list;
         for (const auto &type : serialized.getCanPlaceOn()) {
-            if (type) list.add(std::make_unique<StringTag>(type->getName().getString()));
+            if (type) list.add(std::make_unique<StringTag>(std::string(type->getName().getStringView())));
         }
         out.put("CanPlaceOn", list.copy());
     }
     if (!serialized.getCanDestroy().empty()) {
         ListTag list;
         for (const auto &type : serialized.getCanDestroy()) {
-            if (type) list.add(std::make_unique<StringTag>(type->getName().getString()));
+            if (type) list.add(std::make_unique<StringTag>(std::string(type->getName().getStringView())));
         }
         out.put("CanDestroy", list.copy());
     }
@@ -333,7 +333,7 @@ struct ActorLookup {
 };
 
 bool isSupportedVanillaActorType(BlockActorType type) {
-        // Endstone v0.11.16 declares the vanilla actor component as the second
+        // Endstone v0.11.17 declares the vanilla actor component as the second
     // base of VanillaBlockActor. Data-driven and sentinel actor values do not
     // carry that exact ABI contract and must never be reinterpreted as one.
     switch (type) {
@@ -632,7 +632,7 @@ public:
     explicit Bds2645BlockAdapter(endstone::Server &server)
         : server_(server), public_(makeEndstonePublicAdapter(server)) {}
 
-    std::string_view name() const noexcept override { return "bds-26.65-exact-nbt"; }
+    std::string_view name() const noexcept override { return "bds-26.70-exact-nbt"; }
     AdapterCapabilities capabilities() const noexcept override {
         AdapterCapabilities out;
         out.block_states = true;
@@ -1021,7 +1021,7 @@ public:
             }
             return {ApplyStatus::Applied,
                     updated
-                        ? "applied canonical block-actor NBT through exact BDS 26.65 adapter"
+                        ? "applied canonical block-actor NBT through exact BDS 26.70 adapter"
                         : "block-actor NBT was applied, but readback capture was unavailable",
                     updated ? updated->revision : 0};
         }
@@ -1127,7 +1127,7 @@ public:
         }
         return {ApplyStatus::Applied,
                 updated
-                    ? "applied canonical block-actor NBT through exact BDS 26.65 adapter"
+                    ? "applied canonical block-actor NBT through exact BDS 26.70 adapter"
                     : "container inventory was applied, but readback capture was unavailable",
                 updated ? updated->revision : 0};
     }

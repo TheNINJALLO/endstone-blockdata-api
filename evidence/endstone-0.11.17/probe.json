@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "endstone": "0.11.17",
+  "bds": "1.26.70.3",
+  "wheel_sha256": "ccadcd3397a5359eef29a28f58680c34b056bc8b9c3a9497fb837425f17ffc0f",
+  "persisted_restart": true,
+  "clean_shutdown": true,
+  "connected_client_tested": false,
+  "phases": [
+    {
+      "passed": true,
+      "mode": "write",
+      "checks": {
+        "service_and_bridge": true,
+        "dependent_antigrief_adapter": true,
+        "invalid_nbt_rejected": true,
+        "block_write": true,
+        "canonical_actor_nbt_write": true,
+        "native_container_and_bundle_write": true,
+        "stale_snapshot_rejected": true,
+        "container_item_and_user_nbt": true,
+        "native_bundle_roundtrip": true
+      },
+      "native_version": "0.6.11",
+      "capabilities": {
+        "adapter": "bds-26.70-exact-nbt",
+        "block_states": true,
+        "block_writes": true,
+        "block_entity_nbt": true,
+        "block_entity_nbt_write": true,
+        "canonical_actor_nbt": true,
+        "item_user_nbt": true,
+        "inventory": true,
+        "container_save_nbt": true,
+        "raw_block_entity_nbt": false,
+        "storage_item_reads": true,
+        "storage_item_writes": true,
+        "shelf_reads": true,
+        "shelf_writes": true
+      }
+    },
+    {
+      "passed": true,
+      "mode": "verify",
+      "checks": {
+        "service_and_bridge": true,
+        "dependent_antigrief_adapter": true,
+        "invalid_nbt_rejected": true,
+        "container_item_and_user_nbt": true,
+        "native_bundle_roundtrip": true
+      },
+      "native_version": "0.6.11",
+      "capabilities": {
+        "adapter": "bds-26.70-exact-nbt",
+        "block_states": true,
+        "block_writes": true,
+        "block_entity_nbt": true,
+        "block_entity_nbt_write": true,
+        "canonical_actor_nbt": true,
+        "item_user_nbt": true,
+        "inventory": true,
+        "container_save_nbt": true,
+        "raw_block_entity_nbt": false,
+        "storage_item_reads": true,
+        "storage_item_writes": true,
+        "shelf_reads": true,
+        "shelf_writes": true
+      }
+    }
+  ],
+  "source_commit": "81490b3f2dc7d1e3ec23ccd97107f99bbb198a44",
+  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063",
+  "artifacts": {
+    "endstone-blockdata-api-v0.6.11-bds-1.26.70-linux-x64.sha256": "004c75e5f74a090a77e684934fd0f0ffe59f9cb81364f853066622fd5eb6efb5",
+    "endstone-blockdata-api-v0.6.11-bds-1.26.70-linux-x64.so": "88c9b3f04a516fb95c9fa27fbb74e4afcd598bed357621728c2aa3385fe76815",
+    "endstone-blockdata-api-v0.6.11-bds-1.26.70-linux-x64.zip": "2cfa64f855c9d3d6f0feaa1aa179e800a2b19b01642e834f521dc4bda3e90241",
+    "endstone_blockdata_inspector-0.6.11-cp314-cp314-linux_x86_64.whl": "ccadcd3397a5359eef29a28f58680c34b056bc8b9c3a9497fb837425f17ffc0f"
+  }
+}
