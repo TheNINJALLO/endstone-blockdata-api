@@ -223,14 +223,14 @@ CompoundTag makeItemTag(int slot, const ItemStack &item) {
     if (!serialized.getCanPlaceOn().empty()) {
         ListTag list;
         for (const auto &type : serialized.getCanPlaceOn()) {
-            if (type) list.add(std::make_unique<StringTag>(type->getName().getString()));
+            if (type) list.add(std::make_unique<StringTag>(std::string(type->getName().getStringView())));
         }
         out.put("CanPlaceOn", list.copy());
     }
     if (!serialized.getCanDestroy().empty()) {
         ListTag list;
         for (const auto &type : serialized.getCanDestroy()) {
-            if (type) list.add(std::make_unique<StringTag>(type->getName().getString()));
+            if (type) list.add(std::make_unique<StringTag>(std::string(type->getName().getStringView())));
         }
         out.put("CanDestroy", list.copy());
     }

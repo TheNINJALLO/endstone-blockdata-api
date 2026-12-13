@@ -32,7 +32,7 @@ int main(){
     assert(isExpectedEndstoneVersion("0.11.17", "0.11.17"));
     assert(!isExpectedEndstoneVersion("0.11.11", "0.11.17"));
     assert(!isExpectedEndstoneVersion("0.11.15", "0.11.17"));
-    assert(!isExpectedEndstoneVersion("0.11.17", "0.11.17"));
+    assert(!isExpectedEndstoneVersion("0.11.18", "0.11.17"));
     assert(!isSupportedBds2645Build("26.52"));
     assert(isExpectedEndstoneVersion("v0.11.17", "0.11.17"));
     assert(isExpectedEndstoneVersion("0.11.17+linux.x86-64", "v0.11.17"));

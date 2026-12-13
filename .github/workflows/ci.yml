@@ -129,6 +129,13 @@ jobs:
           $llvm | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
           cmake --version
 
+      - name: Restore pinned Conan packages
+        id: conan-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .conan2-ci/${{ matrix.platform }}/p
+          key: conan-${{ runner.os }}-endstone-0.11.17-${{ hashFiles('conanfile.py') }}
+
       - name: Build and package exact plugin on Linux
         if: runner.os == 'Linux'
         shell: bash
@@ -211,6 +218,13 @@ jobs:
             build-exact/**/conan/**/*.log
           if-no-files-found: warn
           retention-days: 14
+
+      - name: Save pinned Conan packages
+        if: always() && steps.conan-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .conan2-ci/${{ matrix.platform }}/p
+          key: conan-${{ runner.os }}-endstone-0.11.17-${{ hashFiles('conanfile.py') }}
 
   test-wheel:
     name: Build and verify the BlockData command test wheel
