@@ -21,7 +21,7 @@
     }
   },
   "portable_tests": "included in GitHub Actions",
-  "native_validation": "Exact upstream inputs verified. Native compilation and disposable-server qualification are pending.",
+  "native_validation": "Linux native plugin and matching CPython 3.14 wheel passed compilation, relocated import, headless bundle-only startup, live writes and persisted restart/shutdown. Portable C++ and all 89 Python tests passed on Linux and Windows.",
   "github_actions": {
     "push_artifacts": true,
     "tagged_releases": true,
@@ -42,19 +42,25 @@
     "compatibility/bds-1.26.60-preparation.json"
   ],
   "python_version": "0.6.11",
-  "release_channel": "native-candidate",
-  "native_release_ready": false,
-  "qualified_targets": [],
-  "publication_status": "candidate-under-validation",
-  "release_tag": "v0.6.11",
-  "pending_targets": [
+  "release_channel": "stable",
+  "native_release_ready": true,
+  "qualified_targets": [
     {
       "game_version": "1.26.70",
       "bds_package": "1.26.70.3",
       "endstone": "0.11.17",
       "profile": "compatibility/bds-1.26.70.json",
-      "status": "mapped-offline-linux-x64",
-      "platforms": []
+      "status": "qualified-linux-x64",
+      "platforms": [
+        "linux-x64"
+      ],
+      "evidence": "evidence/endstone-0.11.17/probe.json",
+      "workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063"
     }
-  ]
+  ],
+  "publication_status": "stable",
+  "release_tag": "v0.6.11",
+  "pending_targets": [],
+  "qualification_evidence": "evidence/endstone-0.11.17/probe.json",
+  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063"
 }

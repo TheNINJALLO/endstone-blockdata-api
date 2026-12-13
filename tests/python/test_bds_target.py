@@ -59,11 +59,11 @@ class TestBdsTarget(unittest.TestCase):
         self.assertEqual(profile["endstone"]["source_commit"], "8504e04d2660d616a33fbe0730419e357f27d840")
         self.assertEqual(TARGET.DEFAULT_TARGET.name, "bds-1.26.70.json")
         self.assertEqual(profile["game_version"], "1.26.70")
-        self.assertEqual(profile["status"], "mapped-offline-linux-x64")
-        self.assertEqual(profile["qualified_platforms"], [])
+        self.assertEqual(profile["status"], "qualified-linux-x64")
+        self.assertEqual(profile["qualified_platforms"], ["linux-x64"])
         metadata = json.loads((ROOT / "compatibility/versions.json").read_text())
         self.assertEqual(metadata["endstone_requirement"], ">=0.11.11")
-        self.assertEqual(metadata["pending_targets"][0]["bds_package"], "1.26.70.3")
+        self.assertEqual(metadata["qualified_targets"][0]["bds_package"], "1.26.70.3")
         wheel_projects = {
             "endstone-blockdata-api": "examples/python/block_data_inspector_plugin/pyproject.toml",
             "endstone-worldgen-api": "examples/python/world_gen_studio_plugin/pyproject.toml",

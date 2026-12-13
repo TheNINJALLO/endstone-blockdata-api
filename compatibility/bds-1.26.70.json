@@ -4,7 +4,7 @@
   "game_version": "1.26.70",
   "bds_package": "1.26.70.3",
   "bds_runtime": "26.70",
-  "bds_runtime_status": "Published upstream runtime and BDS verified; exact native candidate awaits build and disposable-server qualification.",
+  "bds_runtime_status": "Exact native Linux provider and wheel passed build, relocated import, live write/verify, persisted restart and clean shutdown on Endstone 0.11.17 / BDS 1.26.70.3.",
   "endstone": {
     "minimum_version": "0.11.11",
     "requirement": ">=0.11.11",
@@ -31,7 +31,7 @@
       "gnu_build_id": "8569f70dd29b4643de61b7b1a75b6baa81219cf4"
     }
   },
-  "status": "mapped-offline-linux-x64",
+  "status": "qualified-linux-x64",
   "server_files": {
     "windows-x64": {
       "archive": {
@@ -71,16 +71,18 @@
     "upstream_check": "evidence/endstone-0.11.17/upstream-check.json"
   },
   "network_protocol": 2259,
-  "qualified_platforms": [],
-  "unqualified_platforms": {
-    "linux-x64": "Native port and runtime qualification pending",
-    "windows-x64": "Native port and runtime qualification pending"
-  },
-  "native_release_ready": false,
-  "publication_status": "local-unpublished",
-  "qualification_required": [
-    "Build the native provider and matching CPython 3.14 wheel.",
-    "Pass live block/container/item/bundle writes, restart persistence and clean shutdown."
+  "qualified_platforms": [
+    "linux-x64"
   ],
-  "policy": "The source tag and server hashes identify the requested target. Native support requires exact runtime fingerprints and independent qualification; offline preparation does not enable native hooks."
+  "unqualified_platforms": {
+    "windows-x64": "The exact Windows native port remains unqualified."
+  },
+  "native_release_ready": true,
+  "publication_status": "stable",
+  "qualification_required": [],
+  "policy": "The source tag and server hashes identify the requested target. Native support requires exact runtime fingerprints and independent qualification; offline preparation does not enable native hooks.",
+  "qualification_evidence": "evidence/endstone-0.11.17/probe.json",
+  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063",
+  "qualified_source_commit": "81490b3f2dc7d1e3ec23ccd97107f99bbb198a44",
+  "qualification_scope": "Headless bundle-only startup, dependent Antigrief adapter, invalid NBT rejection, stale snapshot rejection, block/canonical actor/container/user-NBT/bundle writes, restart persistence and clean shutdown. No connected client was used."
 }

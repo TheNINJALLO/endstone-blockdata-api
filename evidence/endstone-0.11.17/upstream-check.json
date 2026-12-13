@@ -1,0 +1,90 @@
+{
+  "checked_at_utc": "2026-12-13T17:31:37.039897+00:00",
+  "requested_endstone": "0.11.17",
+  "requested_bedrock": "26.70",
+  "bds_package": "1.26.70.3",
+  "source_commit": "8504e04d2660d616a33fbe0730419e357f27d840",
+  "checks": {
+    "github_latest_release": {
+      "url": "https://api.github.com/repos/EndstoneMC/endstone/releases/latest",
+      "http_status": 200,
+      "tag_name": "v0.11.17",
+      "published_at": "2026-12-13T02:00:58Z",
+      "html_url": "https://github.com/EndstoneMC/endstone/releases/tag/v0.11.17"
+    },
+    "github_requested_release": {
+      "url": "https://api.github.com/repos/EndstoneMC/endstone/releases/tags/v0.11.17",
+      "http_status": 200,
+      "tag_name": "v0.11.17",
+      "published_at": "2026-12-13T02:00:58Z",
+      "html_url": "https://github.com/EndstoneMC/endstone/releases/tag/v0.11.17"
+    },
+    "github_requested_tag": {
+      "url": "https://api.github.com/repos/EndstoneMC/endstone/git/ref/tags/v0.11.17",
+      "http_status": 200,
+      "ref": "refs/tags/v0.11.17",
+      "object": {
+        "sha": "ac889e2c9e7350d18d03135525250f1a87ef74ba",
+        "type": "tag",
+        "url": "https://api.github.com/repos/EndstoneMC/endstone/git/tags/ac889e2c9e7350d18d03135525250f1a87ef74ba"
+      }
+    },
+    "github_annotated_tag": {
+      "url": "https://api.github.com/repos/EndstoneMC/endstone/git/tags/ac889e2c9e7350d18d03135525250f1a87ef74ba",
+      "http_status": 200,
+      "sha": "ac889e2c9e7350d18d03135525250f1a87ef74ba",
+      "tag": "v0.11.17",
+      "object": {
+        "sha": "8504e04d2660d616a33fbe0730419e357f27d840",
+        "type": "commit",
+        "url": "https://api.github.com/repos/EndstoneMC/endstone/git/commits/8504e04d2660d616a33fbe0730419e357f27d840"
+      }
+    },
+    "pypi_latest": {
+      "url": "https://pypi.org/pypi/endstone/json",
+      "http_status": 200,
+      "version": "0.11.17",
+      "wheels": [
+        "endstone-0.11.17-cp311-cp311-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp311-cp311-win_amd64.whl",
+        "endstone-0.11.17-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp312-cp312-win_amd64.whl",
+        "endstone-0.11.17-cp313-cp313-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp313-cp313-win_amd64.whl",
+        "endstone-0.11.17-cp314-cp314-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp314-cp314-win_amd64.whl",
+        "endstone-0.11.17-cp315-cp315-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp315-cp315-win_amd64.whl"
+      ]
+    },
+    "pypi_requested": {
+      "url": "https://pypi.org/pypi/endstone/0.11.17/json",
+      "http_status": 200,
+      "version": "0.11.17",
+      "wheels": [
+        "endstone-0.11.17-cp311-cp311-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp311-cp311-win_amd64.whl",
+        "endstone-0.11.17-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp312-cp312-win_amd64.whl",
+        "endstone-0.11.17-cp313-cp313-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp313-cp313-win_amd64.whl",
+        "endstone-0.11.17-cp314-cp314-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp314-cp314-win_amd64.whl",
+        "endstone-0.11.17-cp315-cp315-manylinux_2_31_x86_64.whl",
+        "endstone-0.11.17-cp315-cp315-win_amd64.whl"
+      ]
+    }
+  },
+  "source_symbol_tables": {
+    "linux": {
+      "path": "src/bedrock/symbols/linux.h",
+      "sha256_lf": "3e2ca3588f0e8c2c384b58c223e84698370d8e509add7db2a27d3a06a5ce237b"
+    },
+    "windows": {
+      "path": "src/bedrock/symbols/windows.h",
+      "sha256_lf": "d90f7e0bf28cc00845b4cb7cb577cb6628c2b51e822088bc23fcea37ef351598"
+    }
+  },
+  "server_metadata_url": "https://raw.githubusercontent.com/EndstoneMC/bedrock-server-data/v2/release/1.26.70/metadata.json",
+  "archive_checksums_verified": true
+}
