@@ -89,7 +89,7 @@ assert set(plugin_class.commands) == {{"bd"}}
 assert plugin_class.depend == []
 assert plugin_class.provides == ["blockdata_api"]
 _build_commands(copy.deepcopy(plugin_class.commands))
-_build_permissions(copy.deepcopy(plugin_class.permissions))
+_build_permissions(copy.deepcopy(plugin_class.permissions), None)
 plugin_class()
 bridge = importlib.import_module("endstone_blockdata_inspector._endstone_blockdata_live")
 assert {{"available", "capabilities", "capture", "capture_region", "apply"}} <= set(dir(bridge))
@@ -329,7 +329,7 @@ def verify(wheel: Path, *, structure_only: bool = False) -> None:
         if plugin_class.depend != EXPECTED_DEPENDENCIES:
             raise AssertionError(f"unexpected native dependencies: {plugin_class.depend}")
         _build_commands(copy.deepcopy(plugin_class.commands))
-        _build_permissions(copy.deepcopy(plugin_class.permissions))
+        _build_permissions(copy.deepcopy(plugin_class.permissions), None)
         plugin_class()
     else:
         verify_installed_runtime(wheel)
