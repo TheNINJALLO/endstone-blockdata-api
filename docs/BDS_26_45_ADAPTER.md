@@ -1,13 +1,13 @@
-# Exact Bedrock 26.65 BlockActor NBT adapter
+# Exact Bedrock 26.70 BlockActor NBT adapter
 
 | BDS build | Endstone tag | Runtime result |
 |---|---|---|
-| 1.26.65 | v0.11.16 | accepted |
-| 1.26.65 with any other Endstone version | mismatch | refused; public adapter only |
+| 1.26.70 | v0.11.17 | accepted on Linux x86-64 |
+| 1.26.70 with any other Endstone version | mismatch | refused; public adapter only |
 | anything else | none | refused |
 
 The native entry points and instruction fingerprints were verified against the
-official `1.26.65.1` Linux executable and Endstone runtime. The Windows archive identity is retained for provenance; Windows native qualification remains pending. The source-release
+official `1.26.70.3` Linux executable and Endstone 0.11.17 runtime. The Windows archive identity is retained for provenance; Windows native qualification remains pending. The source-release
 metadata records the exact archive URLs and SHA-256 checksums. The downloaded
 server archives are not redistributed by this project.
 
@@ -39,13 +39,9 @@ Native plugins compiled for service ABI 2 load `endstone:blockdata:v2` through E
 Linux requires the same Clang/libc++ environment as Endstone:
 
 ```bash
-./scripts/build_exact.sh 1.26.65
+./scripts/build_exact.sh 1.26.70
 ```
 
-Windows requires clang-cl, CMake 3.29+ and Ninja:
+The native release targets Linux x86-64. The exact Windows native build remains unqualified.
 
-```powershell
-./scripts/build_exact.ps1 -BdsBuild 1.26.65
-```
-
-Only BDS `1.26.65` with Endstone `v0.11.16` is supported. Back up the world before enabling native writes.
+Only BDS `1.26.70` with Endstone `v0.11.17` is supported. Back up the world before enabling native writes.
