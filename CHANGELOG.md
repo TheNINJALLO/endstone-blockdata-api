@@ -1,5 +1,11 @@
 ## 0.6.11 - Endstone 0.11.17 / Bedrock 26.70
 
+## 0.6.12 - Endstone 0.11.18 / Bedrock 26.71
+
+- Updated exact binary fingerprints and native hooks for BDS 1.26.71.1.
+- Native build, live qualification and release packaging are under validation.
+
+
 - Port exact storage/container hooks to BDS 1.26.70.3 and update Endstone APIs.
 - Qualify the Linux native provider and bundle wheel with live writes, full restart persistence and clean shutdown.
 

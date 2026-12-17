@@ -1,16 +1,11 @@
 # Build status
 
-Version: **0.6.11**
+Version: **0.6.12**
 
-Qualified target: Endstone **0.11.17**, BDS **1.26.70.3 / 26.70**,
-protocol **2259**, CPython **3.14**, Linux x86-64.
+Target: Endstone **0.11.18**, BDS **1.26.71.1 / 26.71**, protocol **2259**, CPython **3.14**.
 
-SDK: `8504e04d2660d616a33fbe0730419e357f27d840`.
+SDK: `d90d27a2add4991c5fd24c6440bf80f3bedc92e5`.
 
-The native plugin and wheel passed build, relocated import, headless bundle-only
-startup, dependent Antigrief adapter checks, invalid NBT and stale snapshot
-rejection, block/canonical actor/container/user-NBT/bundle writes, a full persisted
-restart and clean shutdown. Portable C++ and 89 Python tests passed on Linux and Windows.
+Official binary verification and native address mapping passed offline. Native build and live qualification are pending. Previous successful checks are historical and do not qualify this hotfix.
 
-[Successful qualification](https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063); hashes and executed checks are recorded
-in `evidence/endstone-0.11.17/probe.json`. No connected client was used. Windows native support remains unqualified.
+Historical qualification remains in `evidence/native-qualification-endstone-0.11.12.json` and `evidence/endstone-0.11.17/`.

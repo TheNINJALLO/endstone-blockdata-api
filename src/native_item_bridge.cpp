@@ -39,7 +39,7 @@ namespace {
 thread_local Level *active_item_registry_level = nullptr;
 
 // These RVAs and instruction fingerprints are for the official BDS
-// 1.26.70.3 Linux executable; historical Windows profile is disabled. They deliberately stay here instead of in
+// 1.26.71.1 Linux executable; historical Windows profile is disabled. They deliberately stay here instead of in
 // Endstone's symbol table so the plugin never imports an unresolved private
 // Bedrock symbol.
 #if defined(_WIN32)
@@ -78,24 +78,24 @@ constexpr std::array<std::uint8_t, 32> ManagerGiveLifetimePrefix{
     0x48, 0x85, 0xC0, 0x74, 0x5A, 0xF0, 0xFF, 0x40,
 };
 #elif defined(__linux__)
-constexpr std::uintptr_t FlattenStorageItemRva = 0x0c257940;
-constexpr std::uintptr_t FlattenStorageItemCoreRva = 0x0c257960;
+constexpr std::uintptr_t FlattenStorageItemRva = 0x0c280570;
+constexpr std::uintptr_t FlattenStorageItemCoreRva = 0x0c280590;
 constexpr std::size_t StorageContextOffset = 0x1;
 constexpr std::size_t StorageCoreCallOffset = 0xB;
 constexpr std::array<std::uint8_t, 1> StorageFunctionPrefix{
     0x50,
 };
-constexpr std::uintptr_t CreateTrackerRva = 0x0bd147b0;
-constexpr std::uintptr_t TrackStorageItemRva = 0x0bd13200;
-constexpr std::uintptr_t ReceiveContainerLifetimesRva = 0x0af2d070;
-constexpr std::uintptr_t ManagerGiveLifetimeRva = 0x0bcf5690;
+constexpr std::uintptr_t CreateTrackerRva = 0x0bd3d360;
+constexpr std::uintptr_t TrackStorageItemRva = 0x0bd3bdb0;
+constexpr std::uintptr_t ReceiveContainerLifetimesRva = 0x0af55c20;
+constexpr std::uintptr_t ManagerGiveLifetimeRva = 0x0bd1e240;
 constexpr std::ptrdiff_t ContainerOwnerOffset = 0x120;
 constexpr std::ptrdiff_t TrackerListOffset = 0x30;
 constexpr std::array<std::uint8_t, 29> CreateTrackerPrefix{
     0x41, 0x57, 0x41, 0x56, 0x41, 0x55, 0x41, 0x54,
     0x53, 0x48, 0x83, 0xec, 0x10, 0x49, 0x89, 0xd4,
     0x49, 0x89, 0xf5, 0x48, 0x89, 0xfb, 0x48, 0x8b,
-    0x05, 0xcb, 0x94, 0x0d, 0x04,
+    0x05, 0xab, 0xa6, 0x0d, 0x04,
 };
 constexpr std::array<std::uint8_t, 30> TrackStorageItemPrefix{
     0x41, 0x57, 0x41, 0x56, 0x41, 0x55, 0x41, 0x54,
@@ -531,7 +531,7 @@ bool replaceManagers(
 
 ::ItemInstance *endstoneNativeItem(endstone::ItemStack &item) noexcept
 {
-    // Endstone 0.11.17 ItemStack contains exactly one unique_ptr<Impl>. Its
+    // Endstone 0.11.18 ItemStack contains exactly one unique_ptr<Impl>. Its
     // concrete EndstoneItemStack begins with the Impl vptr and then stores an
     // ItemInstance. This is an intentionally pinned x64 layout bridge; using
     // private Endstone RTTI here previously made the plugin fail to load.
@@ -629,7 +629,7 @@ void flattenNativeStorageItem(ItemStackBase &item)
 {
     if (!verifyNativeStorageItemBridge()) {
         throw std::runtime_error(
-            "BDS 1.26.70 storage-item fingerprint verification failed");
+            "BDS 1.26.71 storage-item fingerprint verification failed");
     }
     invokeStorageFunction(FlattenStorageItemRva, item);
 }

@@ -1,5 +1,5 @@
 param(
-  [ValidateSet("1.26.70")][string]$BdsBuild = "1.26.70",
+  [ValidateSet("1.26.71")][string]$BdsBuild = "1.26.71",
   [ValidateSet("windows-x64")][string]$Platform = "windows-x64"
 )
 $ErrorActionPreference = "Stop"

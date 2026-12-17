@@ -1,0 +1,85 @@
+{
+  "project": "endstone-blockdata-api",
+  "schema_version": 1,
+  "game_version": "1.26.71",
+  "bds_package": "1.26.71.1",
+  "bds_runtime": "26.71",
+  "bds_runtime_status": "Official binaries and native contracts verified offline; native build, live writes, restart persistence and shutdown qualification pending.",
+  "endstone": {
+    "minimum_version": "0.11.11",
+    "requirement": ">=0.11.11",
+    "maximum_version": null,
+    "api_version": "0.11",
+    "build_version": "0.11.18",
+    "source_tag": "v0.11.18",
+    "source_commit": "d90d27a2add4991c5fd24c6440bf80f3bedc92e5",
+    "source_repository": "https://github.com/EndstoneMC/endstone.git",
+    "source_symbol_tables": {
+      "linux": {
+        "path": "src/bedrock/symbols/linux.h",
+        "sha256_lf": "f24e47cafce6acb535f9f69b1a3fe9ab7f4115ef499333c4b9dd184ce87d6d92"
+      },
+      "windows": {
+        "path": "src/bedrock/symbols/windows.h",
+        "sha256_lf": "f93aa10022d0489e251e70f43d6d17b3609ef5daf5c24037f0fda635e395fcfc"
+      }
+    },
+    "runtime": {
+      "filename": "libendstone_runtime.so",
+      "sha256": "a692f0fd9d605695390842ccfe4c704cebb22783a94b79bfbe3656814edbabf8",
+      "size_bytes": 96018177,
+      "gnu_build_id": "7f409c783c56d293d8ffef980e3fa4eec4340b57"
+    }
+  },
+  "status": "mapped-offline",
+  "server_files": {
+    "windows-x64": {
+      "archive": {
+        "filename": "bedrock-server-windows-1.26.71.1.zip",
+        "sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+        "size_bytes": 92979311
+      },
+      "executable": {
+        "filename": "bedrock_server.exe",
+        "sha256": "b291c6ad67f821e3fedef46a0b6f11a18c9168de7b4f321c7db8d69ad3680cd0",
+        "size_bytes": 244324208,
+        "format": "PE32+"
+      }
+    },
+    "linux-x64": {
+      "archive": {
+        "filename": "bedrock-server-linux-1.26.71.1.zip",
+        "sha256": "dfc2a3ff333d486442b774afac16ea1ef45bdb6f52bdd894add89573fbba2bb6",
+        "size_bytes": 102077898
+      },
+      "executable": {
+        "filename": "bedrock_server",
+        "sha256": "e8acca93e468e523677c2958c9c93c1aab8e26e85c38a7cced9aa1c85514c765",
+        "size_bytes": 266428720,
+        "format": "ELF64",
+        "gnu_build_id": "b9aa49a6238d1396c70ab046469cbf3aaf11de55"
+      }
+    }
+  },
+  "provenance": {
+    "server_metadata_url": "https://raw.githubusercontent.com/EndstoneMC/bedrock-server-data/v2/release/1.26.71/metadata.json",
+    "download_urls": {
+      "linux-x64": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.71.1.zip",
+      "windows-x64": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip"
+    },
+    "archive_checksums_verified": true,
+    "upstream_check": "evidence/endstone-0.11.18/upstream-check.json"
+  },
+  "network_protocol": 2259,
+  "qualified_platforms": [],
+  "unqualified_platforms": {
+    "windows-x64": "The exact Windows native port remains unqualified."
+  },
+  "native_release_ready": false,
+  "publication_status": "candidate-under-validation",
+  "qualification_required": [
+    "Compile the native plugins and matching bundle wheels against Endstone 0.11.18.",
+    "Run exact-binary checks, disposable-server feature checks, restart persistence and clean shutdown."
+  ],
+  "policy": "The source tag and server hashes identify the requested target. Native support requires exact runtime fingerprints and independent qualification; offline preparation does not enable native hooks."
+}

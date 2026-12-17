@@ -1,13 +1,13 @@
 {
   "schema": 3,
   "project": "endstone-blockdata-api",
-  "api": "0.6.11",
-  "adapter_family": "minecraft-bedrock-26.70",
+  "api": "0.6.12",
+  "adapter_family": "minecraft-bedrock-26.71",
   "adapters": [
     {
-      "bds": "1.26.70",
-      "endstone": "0.11.17",
-      "status": "qualified-linux-x64",
+      "bds": "1.26.71",
+      "endstone": "0.11.18",
+      "status": "pending-live-validation",
       "features": [
         "block_states",
         "block_writes",
@@ -26,9 +26,7 @@
         "endstone_service",
         "live_python_bridge"
       ],
-      "platforms": [
-        "linux-x64"
-      ]
+      "platforms": []
     }
   ],
   "not_claimed": [
@@ -37,7 +35,16 @@
   ],
   "policy": "fail-closed; exact runtime BDS build and mapped Endstone version required",
   "endstone_requirement": ">=0.11.11",
-  "pending_targets": [],
+  "pending_targets": [
+    {
+      "game_version": "1.26.71",
+      "bds_package": "1.26.71.1",
+      "endstone": "0.11.18",
+      "profile": "compatibility/bds-1.26.71.json",
+      "status": "pending-live-validation",
+      "platforms": []
+    }
+  ],
   "historical_preparation_profiles": [
     "compatibility/bds-1.26.50.5.json",
     "compatibility/bds-1.26.60-preparation.json"
