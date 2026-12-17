@@ -1,12 +1,12 @@
 {
   "schema": 3,
   "project": "endstone-blockdata-api",
-  "api": "0.6.11",
-  "adapter_family": "minecraft-bedrock-26.70",
+  "api": "0.6.12",
+  "adapter_family": "minecraft-bedrock-26.71",
   "adapters": [
     {
-      "bds": "1.26.70",
-      "endstone": "0.11.17",
+      "bds": "1.26.71",
+      "endstone": "0.11.18",
       "status": "qualified-linux-x64",
       "features": [
         "block_states",
@@ -43,6 +43,18 @@
     "compatibility/bds-1.26.60-preparation.json"
   ],
   "qualified_targets": [
+    {
+      "game_version": "1.26.71",
+      "bds_package": "1.26.71.1",
+      "endstone": "0.11.18",
+      "profile": "compatibility/bds-1.26.71.json",
+      "status": "qualified-linux-x64",
+      "platforms": [
+        "linux-x64"
+      ],
+      "evidence": "evidence/endstone-0.11.18/probe.json",
+      "workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49943335156"
+    },
     {
       "game_version": "1.26.70",
       "bds_package": "1.26.70.3",

@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-12-17T00:27:24.713599+00:00",
+  "requested_endstone": "0.11.18",
+  "requested_bedrock": "26.71",
+  "bds_package": "1.26.71.1",
+  "source_commit": "d90d27a2add4991c5fd24c6440bf80f3bedc92e5",
+  "release": {
+    "tag_name": "v0.11.18",
+    "published_at": "2026-12-16T22:48:32Z",
+    "html_url": "https://github.com/EndstoneMC/endstone/releases/tag/v0.11.18",
+    "body": "### Added\n\n- Added support for BDS version 1.26.71.\n\n### Changed\n\n- Improved chunk loading speed when many players join or teleport at once.\n- Improved chunk generation speed with many players online.\n- Further reduced the cost of the locator bar with many players online.\n- Reduced the cost of autosave when many chunks are loaded.\n\n### Fixed\n\n- Fixed a memory leak while players explore new areas (#580).\n- Fixed players outside the local network being unable to join a NetherNet server behind NAT (#592).\n- Fixed a memory leak when players, the console or plugins run commands (#581).\n- Fixed a memory leak when arrows, snowballs, eggs or other projectiles are spawned.\n\n**Full Changelog**: https://github.com/EndstoneMC/endstone/compare/v0.11.17...v0.11.18\n"
+  },
+  "source_symbol_tables": {
+    "linux": {
+      "path": "src/bedrock/symbols/linux.h",
+      "sha256_lf": "f24e47cafce6acb535f9f69b1a3fe9ab7f4115ef499333c4b9dd184ce87d6d92"
+    },
+    "windows": {
+      "path": "src/bedrock/symbols/windows.h",
+      "sha256_lf": "f93aa10022d0489e251e70f43d6d17b3609ef5daf5c24037f0fda635e395fcfc"
+    }
+  },
+  "server_metadata_url": "https://raw.githubusercontent.com/EndstoneMC/bedrock-server-data/v2/release/1.26.71/metadata.json",
+  "archive_checksums_verified": true,
+  "downloads": [
+    {
+      "filename": "bedrock-server-windows-1.26.71.1.zip",
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip",
+      "sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+      "size_bytes": 92979311
+    },
+    {
+      "filename": "bedrock-server-linux-1.26.71.1.zip",
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.71.1.zip",
+      "sha256": "dfc2a3ff333d486442b774afac16ea1ef45bdb6f52bdd894add89573fbba2bb6",
+      "size_bytes": 102077898
+    },
+    {
+      "filename": "endstone-0.11.18-cp314-cp314-manylinux_2_31_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/44/d8/0511b08db96c14d2f681beb994378a97b14043f89765aaa33928679b2c56/endstone-0.11.18-cp314-cp314-manylinux_2_31_x86_64.whl",
+      "sha256": "724fafa7d30eb9adba452c917c47e0a6d9d6f274c61ffa105141b613cfe3cc83",
+      "size_bytes": 52893059
+    },
+    {
+      "filename": "endstone-0.11.18-cp314-cp314-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/1d/a8/4750b421453b642894cf8fd39c7489d42d0fdb4b1757beb39b4cbaa77759/endstone-0.11.18-cp314-cp314-win_amd64.whl",
+      "sha256": "df0a5b0d819dbe3bf7e447786f0a2d6db2f2634b35b6dc431d4e6cbd9a7fa0c4",
+      "size_bytes": 22137129
+    }
+  ]
+}

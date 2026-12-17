@@ -51,19 +51,19 @@ class TestBdsTarget(unittest.TestCase):
                 self.assertFalse(TARGET.endstone_at_least(version, "0.11.11"))
 
     def test_recorded_target_selects_known_endstone_and_keeps_native_qualification_explicit(self):
-        profile = json.loads((ROOT / "compatibility/bds-1.26.70.json").read_text())
-        self.assertEqual(profile["bds_package"], "1.26.70.3")
+        profile = json.loads((ROOT / "compatibility/bds-1.26.71.json").read_text())
+        self.assertEqual(profile["bds_package"], "1.26.71.1")
         self.assertEqual(profile["endstone"]["requirement"], ">=0.11.11")
         self.assertIsNone(profile["endstone"]["maximum_version"])
-        self.assertEqual(profile["endstone"]["build_version"], "0.11.17")
-        self.assertEqual(profile["endstone"]["source_commit"], "8504e04d2660d616a33fbe0730419e357f27d840")
-        self.assertEqual(TARGET.DEFAULT_TARGET.name, "bds-1.26.70.json")
-        self.assertEqual(profile["game_version"], "1.26.70")
+        self.assertEqual(profile["endstone"]["build_version"], "0.11.18")
+        self.assertEqual(profile["endstone"]["source_commit"], "d90d27a2add4991c5fd24c6440bf80f3bedc92e5")
+        self.assertEqual(TARGET.DEFAULT_TARGET.name, "bds-1.26.71.json")
+        self.assertEqual(profile["game_version"], "1.26.71")
         self.assertEqual(profile["status"], "qualified-linux-x64")
         self.assertEqual(profile["qualified_platforms"], ["linux-x64"])
         metadata = json.loads((ROOT / "compatibility/versions.json").read_text())
         self.assertEqual(metadata["endstone_requirement"], ">=0.11.11")
-        self.assertEqual(metadata["qualified_targets"][0]["bds_package"], "1.26.70.3")
+        self.assertEqual(metadata["qualified_targets"][0]["bds_package"], "1.26.71.1")
         wheel_projects = {
             "endstone-blockdata-api": "examples/python/block_data_inspector_plugin/pyproject.toml",
             "endstone-worldgen-api": "examples/python/world_gen_studio_plugin/pyproject.toml",

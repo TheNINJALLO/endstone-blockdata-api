@@ -1,27 +1,27 @@
 {
   "name": "endstone-blockdata-api",
-  "version": "0.6.11",
-  "adapter_family": "minecraft-bedrock-26.70",
+  "version": "0.6.12",
+  "adapter_family": "minecraft-bedrock-26.71",
   "supported_bds": [
-    "1.26.70"
+    "1.26.71"
   ],
   "endstone_tags": [
-    "v0.11.17"
+    "v0.11.18"
   ],
   "verified_bds_archives": {
     "windows-x64": {
-      "version": "1.26.70.3",
-      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.70.3.zip",
-      "sha256": "f6ab4f35d22a74bfe2cb578fe071d58a99ff37bda49baff455319dfd6a9cc82c"
+      "version": "1.26.71.1",
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip",
+      "sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed"
     },
     "linux-x64": {
-      "version": "1.26.70.3",
-      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip",
-      "sha256": "495b0440c31fe2eb721fe9a3c57144456dda202e70c464fac96dc501670560fb"
+      "version": "1.26.71.1",
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.71.1.zip",
+      "sha256": "dfc2a3ff333d486442b774afac16ea1ef45bdb6f52bdd894add89573fbba2bb6"
     }
   },
   "portable_tests": "included in GitHub Actions",
-  "native_validation": "Linux native plugin and matching CPython 3.14 wheel passed compilation, relocated import, headless bundle-only startup, live writes and persisted restart/shutdown. Portable C++ and all 89 Python tests passed on Linux and Windows.",
+  "native_validation": "The Linux native provider and matching CPython 3.14 wheel passed compilation, relocated import, bundle-only startup, live block/container/item/bundle writes, full restart persistence and clean shutdown. Portable C++ and Python checks passed on Linux and Windows.",
   "github_actions": {
     "push_artifacts": true,
     "tagged_releases": true,
@@ -29,7 +29,7 @@
       "linux-x64"
     ],
     "bds": [
-      "1.26.70"
+      "1.26.71"
     ],
     "linux_runner": "ubuntu-22.04 + clang-20 + libc++20 + Ninja",
     "windows_toolchain": "Visual Studio environment + clang-cl + lld-link + Ninja + Conan 2",
@@ -41,26 +41,26 @@
     "compatibility/bds-1.26.50.5.json",
     "compatibility/bds-1.26.60-preparation.json"
   ],
-  "python_version": "0.6.11",
+  "python_version": "0.6.12",
   "release_channel": "stable",
   "native_release_ready": true,
   "qualified_targets": [
     {
-      "game_version": "1.26.70",
-      "bds_package": "1.26.70.3",
-      "endstone": "0.11.17",
-      "profile": "compatibility/bds-1.26.70.json",
+      "game_version": "1.26.71",
+      "bds_package": "1.26.71.1",
+      "endstone": "0.11.18",
+      "profile": "compatibility/bds-1.26.71.json",
       "status": "qualified-linux-x64",
       "platforms": [
         "linux-x64"
       ],
-      "evidence": "evidence/endstone-0.11.17/probe.json",
-      "workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063"
+      "evidence": "evidence/endstone-0.11.18/probe.json",
+      "workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49943335156"
     }
   ],
   "publication_status": "stable",
-  "release_tag": "v0.6.11",
+  "release_tag": "v0.6.12",
   "pending_targets": [],
-  "qualification_evidence": "evidence/endstone-0.11.17/probe.json",
-  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063"
+  "qualification_evidence": "evidence/endstone-0.11.18/probe.json",
+  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49943335156"
 }

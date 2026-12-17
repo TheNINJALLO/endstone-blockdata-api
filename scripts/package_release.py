@@ -16,7 +16,7 @@ PROJECTS = {
         "slug": "endstone-blockdata-api",
         "plugin_prefix": "endstone_blockdata_bds_",
         "wheel_prefix": "endstone_blockdata_inspector",
-        "supported_bds": {"1.26.70"},
+        "supported_bds": {"1.26.71"},
     },
     "worldgen": {
         "slug": "endstone-worldgen-api",

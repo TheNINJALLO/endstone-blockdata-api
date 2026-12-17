@@ -1,3 +1,8 @@
+## 0.6.12 - Endstone 0.11.18 / Bedrock 26.71
+
+- Update exact native addresses, instruction fingerprints and runtime guards for BDS 1.26.71.1.
+- Native builds and disposable-server qualification passed.
+
 ## 0.6.11 - Endstone 0.11.17 / Bedrock 26.70
 
 - Port exact storage/container hooks to BDS 1.26.70.3 and update Endstone APIs.

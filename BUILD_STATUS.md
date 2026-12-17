@@ -1,16 +1,17 @@
 # Build status
 
-Version: **0.6.11**
+Version: **0.6.12**
 
-Qualified target: Endstone **0.11.17**, BDS **1.26.70.3 / 26.70**,
-protocol **2259**, CPython **3.14**, Linux x86-64.
+Qualified target: **Endstone 0.11.18**, **BDS 1.26.71.1 / 26.71**, protocol **2259**,
+CPython **3.14**, Linux x86-64.
 
-SDK: `8504e04d2660d616a33fbe0730419e357f27d840`.
+SDK commit: `d90d27a2add4991c5fd24c6440bf80f3bedc92e5`.
 
-The native plugin and wheel passed build, relocated import, headless bundle-only
-startup, dependent Antigrief adapter checks, invalid NBT and stale snapshot
-rejection, block/canonical actor/container/user-NBT/bundle writes, a full persisted
-restart and clean shutdown. Portable C++ and 89 Python tests passed on Linux and Windows.
+The Linux native provider and matching CPython 3.14 wheel passed compilation, relocated import, bundle-only startup, live block/container/item/bundle writes, full restart persistence and clean shutdown. Portable C++ and Python checks passed on Linux and Windows.
 
-[Successful qualification](https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49142611063); hashes and executed checks are recorded
-in `evidence/endstone-0.11.17/probe.json`. No connected client was used. Windows native support remains unqualified.
+[Successful qualification](https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49943335156). Executed checks and the tested source
+commit `0bfd25ea5f300e5dd3d04f204df3d6710b4c4641` are recorded in `evidence/endstone-0.11.18/probe.json`. Release: [v0.6.12](https://github.com/TheNINJALLO/endstone-blockdata-api/releases/tag/v0.6.12).
+No connected client was used. Windows native support remains unqualified.
+
+Historical records, including `native-qualification-endstone-0.11.12.json`, remain
+under `evidence/`.

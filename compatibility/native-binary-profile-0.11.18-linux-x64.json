@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "bds_package": "1.26.71.1",
+  "endstone": "0.11.18",
+  "platform": "linux-x64",
+  "endstone_commit": "d90d27a2add4991c5fd24c6440bf80f3bedc92e5",
+  "native_adapter_qualified": false,
+  "images": {
+    "BdsOffsets": {
+      "filename": "bedrock_server",
+      "sha256": "e8acca93e468e523677c2958c9c93c1aab8e26e85c38a7cced9aa1c85514c765",
+      "size_bytes": 266428720,
+      "format": "ELF64",
+      "gnu_build_id": "b9aa49a6238d1396c70ab046469cbf3aaf11de55",
+      "sites": [
+        {
+          "previous_address": "0xc257940",
+          "address": "0xc280570",
+          "file_offset": 203945328,
+          "bytes": "50c644240702488d742407e81000000058c3cccccccccccccccccccccccccccc",
+          "method": "unique-normalized-function"
+        },
+        {
+          "previous_address": "0xc257960",
+          "address": "0xc280590",
+          "file_offset": 203945360,
+          "bytes": "554157415641554154534883ec28488b47084885c00f84dc0100004889fb488b",
+          "method": "unique-normalized-function"
+        },
+        {
+          "previous_address": "0xbd147b0",
+          "address": "0xbd3d360",
+          "file_offset": 198427488,
+          "bytes": "4157415641554154534883ec104989d44989f54889fb488b05aba60d04488d3d",
+          "method": "unique-normalized-function"
+        },
+        {
+          "previous_address": "0xbd13200",
+          "address": "0xbd3bdb0",
+          "file_offset": 198421936,
+          "bytes": "4157415641554154534889fb488b42084885c00f84c1000000488b384885ff0f",
+          "method": "unique-normalized-function"
+        },
+        {
+          "previous_address": "0xaf2d070",
+          "address": "0xaf55c20",
+          "file_offset": 183847968,
+          "bytes": "4157415641554154534989f64889fb4c8ba7200100004c8baf280100004d39ec",
+          "method": "unique-normalized-function"
+        },
+        {
+          "previous_address": "0xbcf5690",
+          "address": "0xbd1e240",
+          "file_offset": 198300224,
+          "bytes": "534883ec204889f3488b4f1048894c2410488b571848895424184885d27431f0",
+          "method": "unique-normalized-function"
+        }
+      ]
+    }
+  }
+}

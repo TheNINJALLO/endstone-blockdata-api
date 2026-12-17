@@ -1,11 +1,11 @@
 {
   "kind": "blockdata",
-  "version": "0.6.11",
-  "tag": "v0.6.11",
-  "title": "Endstone BlockData API v0.6.11",
+  "version": "0.6.12",
+  "tag": "v0.6.12",
+  "title": "Endstone BlockData API v0.6.12",
   "workflow": "ci.yml",
   "artifacts": [
-    "endstone-blockdata-api-exact-1.26.70-linux-x64",
+    "endstone-blockdata-api-exact-1.26.71-linux-x64",
     "blockdata-bundle-startup-linux-x64"
   ]
 }

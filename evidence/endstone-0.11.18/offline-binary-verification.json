@@ -1,0 +1,9 @@
+{
+  "binary_profile_verified": true,
+  "bds_package": "1.26.71.1",
+  "endstone": "0.11.18",
+  "sites_checked": {
+    "BdsOffsets": 6
+  },
+  "native_adapter_qualified": false
+}

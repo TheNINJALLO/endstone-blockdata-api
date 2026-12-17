@@ -78,9 +78,9 @@ for phase in ("write", "verify"):
     shutil.copyfile(log_path, server / "server.log")
 runtime = Path(importlib.util.find_spec("endstone").origin).parent / "libendstone_runtime.so"
 subprocess.run([sys.executable, str(ROOT / "scripts/verify_native_binary.py"),
-                "--profile", str(ROOT / "compatibility/native-binary-profile-0.11.17-linux-x64.json"),
+                "--profile", str(ROOT / "compatibility/native-binary-profile-0.11.18-linux-x64.json"),
                 "--bds", str(server / "bedrock_server"), "--endstone-runtime", str(runtime)], check=True)
-report = {"passed": True, "endstone": "0.11.17", "bds": "1.26.70.3",
+report = {"passed": True, "endstone": "0.11.18", "bds": "1.26.71.1",
           "wheel_sha256": hashlib.sha256(args.wheel.read_bytes()).hexdigest(),
           "persisted_restart": True, "clean_shutdown": True, "connected_client_tested": False,
           "phases": reports}
