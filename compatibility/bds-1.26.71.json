@@ -4,7 +4,7 @@
   "game_version": "1.26.71",
   "bds_package": "1.26.71.1",
   "bds_runtime": "26.71",
-  "bds_runtime_status": "The Endstone runtime identities and Bedrock server files are verified. Native qualification is pending.",
+  "bds_runtime_status": "The Linux bundle passed startup, block, container, item and bundle writes, restart persistence and clean shutdown. Portable C++ and Python tests passed on Linux and Windows.",
   "endstone": {
     "minimum_version": "0.11.11",
     "requirement": ">=0.11.11",
@@ -31,7 +31,7 @@
       "gnu_build_id": "4a59a2c826a3593f15e7289cba2cfacbe475ebac"
     }
   },
-  "status": "mapped-offline",
+  "status": "qualified-linux-x64",
   "server_files": {
     "windows-x64": {
       "archive": {
@@ -71,14 +71,18 @@
     "upstream_check": "evidence/endstone-0.11.19/upstream-check.json"
   },
   "network_protocol": 2259,
-  "qualified_platforms": [],
+  "qualified_platforms": [
+    "linux-x64"
+  ],
   "unqualified_platforms": {
     "windows-x64": "Native support remains unqualified on Windows."
   },
-  "native_release_ready": false,
-  "publication_status": "candidate-under-validation",
-  "qualification_required": [
-    "Compile the plugins and wheels against Endstone 0.11.19 and run the headless qualification suite."
-  ],
-  "policy": "The source tag and server hashes identify the requested target. Native support requires exact runtime fingerprints and independent qualification; offline preparation does not enable native hooks."
+  "native_release_ready": true,
+  "publication_status": "stable",
+  "qualification_required": [],
+  "policy": "The source tag and server hashes identify the requested target. Native support requires exact runtime fingerprints and independent qualification; offline preparation does not enable native hooks.",
+  "qualification_evidence": "evidence/endstone-0.11.19/probe.json",
+  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/53167462778",
+  "qualified_source_commit": "59c88573a95bfb7faad8dbefd35aac4e7070bf7d",
+  "qualification_scope": "The Linux bundle passed startup, block, container, item and bundle writes, restart persistence and clean shutdown. Portable C++ and Python tests passed on Linux and Windows. No connected client was used."
 }

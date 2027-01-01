@@ -1,3 +1,8 @@
+## 0.6.13 - Endstone 0.11.19 / Bedrock 26.71
+
+- Rebuild the inspector bundle against the 0.11.19 SDK and check that the native adapter rejects 0.11.18 even on the same Bedrock server.
+- The Linux bundle passed startup, block, container, item and bundle writes, restart persistence and clean shutdown. Portable C++ and Python tests passed on Linux and Windows.
+
 ## 0.6.12 - Endstone 0.11.18 / Bedrock 26.71
 
 - Update exact native addresses, instruction fingerprints and runtime guards for BDS 1.26.71.1.

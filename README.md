@@ -1,7 +1,10 @@
 # Endstone BlockData API v0.6.13
 
+Stable release: [v0.6.13](https://github.com/TheNINJALLO/endstone-blockdata-api/releases/tag/v0.6.13).
 Targets **Endstone 0.11.19**, **BDS 1.26.71.1 / runtime 26.71**, protocol **2259**,
 **CPython 3.14**, Linux x86-64.
+
+The Linux bundle passed startup, block, container, item and bundle writes, restart persistence and clean shutdown. Portable C++ and Python tests passed on Linux and Windows.
 
 Stop the server, replace the matching plugin files, and preserve configuration/data.
 Install the matching inspector bundle wheel in `plugins/`; it includes the API and native provider. Use Python 3.14 with `endstone==0.11.19`, then restart.
