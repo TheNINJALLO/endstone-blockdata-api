@@ -55,8 +55,8 @@ class TestBdsTarget(unittest.TestCase):
         self.assertEqual(profile["bds_package"], "1.26.71.1")
         self.assertEqual(profile["endstone"]["requirement"], ">=0.11.11")
         self.assertIsNone(profile["endstone"]["maximum_version"])
-        self.assertEqual(profile["endstone"]["build_version"], "0.11.18")
-        self.assertEqual(profile["endstone"]["source_commit"], "d90d27a2add4991c5fd24c6440bf80f3bedc92e5")
+        self.assertEqual(profile["endstone"]["build_version"], "0.11.19")
+        self.assertEqual(profile["endstone"]["source_commit"], "25983c3ab0504aff5f6eaa0b08b3b50693db3c28")
         self.assertEqual(TARGET.DEFAULT_TARGET.name, "bds-1.26.71.json")
         self.assertEqual(profile["game_version"], "1.26.71")
         self.assertEqual(profile["status"], "qualified-linux-x64")
@@ -64,6 +64,12 @@ class TestBdsTarget(unittest.TestCase):
         metadata = json.loads((ROOT / "compatibility/versions.json").read_text())
         self.assertEqual(metadata["endstone_requirement"], ">=0.11.11")
         self.assertEqual(metadata["qualified_targets"][0]["bds_package"], "1.26.71.1")
+        self.assertEqual(profile["network_protocol"], 2259)
+        self.assertEqual(metadata["qualified_targets"][0]["endstone"], profile["endstone"]["build_version"])
+        previous = next(t for t in metadata["qualified_targets"] if t["endstone"] == "0.11.18")
+        previous_profile = json.loads((ROOT / previous["profile"]).read_text())
+        self.assertEqual(previous_profile["endstone"]["build_version"], "0.11.18")
+        self.assertNotEqual(previous_profile["endstone"]["runtime"]["sha256"], profile["endstone"]["runtime"]["sha256"])
         wheel_projects = {
             "endstone-blockdata-api": "examples/python/block_data_inspector_plugin/pyproject.toml",
             "endstone-worldgen-api": "examples/python/world_gen_studio_plugin/pyproject.toml",

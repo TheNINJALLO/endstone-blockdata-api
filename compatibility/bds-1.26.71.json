@@ -4,31 +4,31 @@
   "game_version": "1.26.71",
   "bds_package": "1.26.71.1",
   "bds_runtime": "26.71",
-  "bds_runtime_status": "The Linux native provider and matching CPython 3.14 wheel passed compilation, relocated import, bundle-only startup, live block/container/item/bundle writes, full restart persistence and clean shutdown. Portable C++ and Python checks passed on Linux and Windows.",
+  "bds_runtime_status": "The Linux bundle passed startup, block, container, item and bundle writes, restart persistence and clean shutdown. Portable C++ and Python tests passed on Linux and Windows.",
   "endstone": {
     "minimum_version": "0.11.11",
     "requirement": ">=0.11.11",
     "maximum_version": null,
     "api_version": "0.11",
-    "build_version": "0.11.18",
-    "source_tag": "v0.11.18",
-    "source_commit": "d90d27a2add4991c5fd24c6440bf80f3bedc92e5",
+    "build_version": "0.11.19",
+    "source_tag": "v0.11.19",
+    "source_commit": "25983c3ab0504aff5f6eaa0b08b3b50693db3c28",
     "source_repository": "https://github.com/EndstoneMC/endstone.git",
     "source_symbol_tables": {
       "linux": {
         "path": "src/bedrock/symbols/linux.h",
-        "sha256_lf": "f24e47cafce6acb535f9f69b1a3fe9ab7f4115ef499333c4b9dd184ce87d6d92"
+        "sha256_lf": "1b3a8bbdefb02702b4745f3ae3226ceeb6497967bea9cee90e33b4d0fd065e58"
       },
       "windows": {
         "path": "src/bedrock/symbols/windows.h",
-        "sha256_lf": "f93aa10022d0489e251e70f43d6d17b3609ef5daf5c24037f0fda635e395fcfc"
+        "sha256_lf": "aa61a7f18f7a18f4e927e118acae8a7339e88e4b074813b31954a3711d9fdd0e"
       }
     },
     "runtime": {
       "filename": "libendstone_runtime.so",
-      "sha256": "a692f0fd9d605695390842ccfe4c704cebb22783a94b79bfbe3656814edbabf8",
-      "size_bytes": 96018177,
-      "gnu_build_id": "7f409c783c56d293d8ffef980e3fa4eec4340b57"
+      "sha256": "2de0d807b60754d53f8d7c7b1a9a238d4ddcd7d5fb59e9e9fae0f09123517846",
+      "size_bytes": 40804209,
+      "gnu_build_id": "4a59a2c826a3593f15e7289cba2cfacbe475ebac"
     }
   },
   "status": "qualified-linux-x64",
@@ -68,7 +68,7 @@
       "windows-x64": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip"
     },
     "archive_checksums_verified": true,
-    "upstream_check": "evidence/endstone-0.11.18/upstream-check.json"
+    "upstream_check": "evidence/endstone-0.11.19/upstream-check.json"
   },
   "network_protocol": 2259,
   "qualified_platforms": [
@@ -81,8 +81,8 @@
   "publication_status": "stable",
   "qualification_required": [],
   "policy": "The source tag and server hashes identify the requested target. Native support requires exact runtime fingerprints and independent qualification; offline preparation does not enable native hooks.",
-  "qualification_evidence": "evidence/endstone-0.11.18/probe.json",
-  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/49943335156",
-  "qualified_source_commit": "0bfd25ea5f300e5dd3d04f204df3d6710b4c4641",
-  "qualification_scope": "The Linux native provider and matching CPython 3.14 wheel passed compilation, relocated import, bundle-only startup, live block/container/item/bundle writes, full restart persistence and clean shutdown. Portable C++ and Python checks passed on Linux and Windows. No connected client was used."
+  "qualification_evidence": "evidence/endstone-0.11.19/probe.json",
+  "qualification_workflow": "https://github.com/TheNINJALLO/endstone-blockdata-api/actions/runs/53167462778",
+  "qualified_source_commit": "59c88573a95bfb7faad8dbefd35aac4e7070bf7d",
+  "qualification_scope": "The Linux bundle passed startup, block, container, item and bundle writes, restart persistence and clean shutdown. Portable C++ and Python tests passed on Linux and Windows. No connected client was used."
 }

@@ -91,7 +91,7 @@ def inspect_archive(path: Path, platform: str) -> dict:
 
 
 def endstone_at_least(version: str, minimum: str) -> bool:
-    # Compare numeric components, never lexicographic strings (0.11.9 < 0.11.18).
+    # Compare numeric components, never lexicographic strings (0.11.9 < 0.11.19).
     # Development builds are eligible for preparation, not native qualification.
     pattern = r"v?(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(?:(?:\.dev[0-9]+|-dev(?:\.[0-9A-Za-z-]+)*))?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?"
     actual = re.fullmatch(pattern, version)
