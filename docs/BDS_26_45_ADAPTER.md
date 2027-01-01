@@ -2,12 +2,12 @@
 
 | BDS build | Endstone tag | Runtime result |
 |---|---|---|
-| 1.26.71 | v0.11.18 | accepted on Linux x86-64 |
+| 1.26.71 | v0.11.19 | accepted on Linux x86-64 |
 | 1.26.71 with any other Endstone version | mismatch | refused; public adapter only |
 | anything else | none | refused |
 
 The native entry points and instruction fingerprints were verified against the
-official `1.26.71.1` Linux executable and Endstone 0.11.18 runtime. The Windows archive identity is retained for provenance; Windows native qualification remains pending. The source-release
+official `1.26.71.1` Linux executable and Endstone 0.11.19 runtime. The Windows archive identity is retained for provenance; Windows native qualification remains pending. The source-release
 metadata records the exact archive URLs and SHA-256 checksums. The downloaded
 server archives are not redistributed by this project.
 
@@ -44,4 +44,4 @@ Linux requires the same Clang/libc++ environment as Endstone:
 
 The native release targets Linux x86-64. The exact Windows native build remains unqualified.
 
-Only BDS `1.26.71` with Endstone `v0.11.18` is supported. Back up the world before enabling native writes.
+Only BDS `1.26.71` with Endstone `v0.11.19` is supported. Back up the world before enabling native writes.

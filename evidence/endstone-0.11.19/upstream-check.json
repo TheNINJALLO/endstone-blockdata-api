@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2027-01-01T16:34:55.356807+00:00",
+  "requested_endstone": "0.11.19",
+  "requested_bedrock": "26.71",
+  "bds_package": "1.26.71.1",
+  "source_commit": "25983c3ab0504aff5f6eaa0b08b3b50693db3c28",
+  "release": {
+    "tag_name": "v0.11.19",
+    "published_at": "2027-01-01T13:24:05Z",
+    "html_url": "https://github.com/EndstoneMC/endstone/releases/tag/v0.11.19",
+    "body": "### Added\n\n- Added `[entity-activation-range]` to `endstone.toml`: mobs of each kind farther than the set distance from every player stop ticking, as in Paper. It is off by default.\n\n### Changed\n\n- `Player.close_form()` now runs the close callbacks of the forms it closes.\n- Framed maps showing player markers now use much less server CPU (#635).\n- Each player now receives the chunks nearest to them first.\n- A player's movement is now sent to others only when it changed, as Java does.\n- Release wheels are smaller.\n\n### Fixed\n\n- Fixed joins stalling on \"Locating server\" on servers with client-side generation off.\n- Fixed `ByteArrayTag` storing the wrong bytes when built from a stepped or reversed `memoryview` through `buffer` (#634).\n- Fixed console lines being lost when more than 15 arrived at once (#629).\n- Fixed the server crashing when a plugin looks up an unknown block type, such as with `BlockType.get`.\n- Fixed `CommandSenderWrapper` missing messages and errors from Python plugin commands (#626).\n- Fixed `PlayerQuitEvent` firing for a player who left before `PlayerJoinEvent`.\n- Fixed survival players being treated as creative or spectator players on a world whose default game mode is creative or spectator.\n- Fixed `PlayerTeleportEvent` and `ActorTeleportEvent` ignoring the dimension of `to_location`, so a listener can now send a player or actor to another dimension.\n- Fixed brittle ice not forming where water meets blue ice.\n- Fixed add-on campfire recipes for armour and other items that ignore their aux value never cooking.\n- Fixed the server crashing on Windows when shutting down after `stop` is typed in the console.\n\n**Full Changelog**: https://github.com/EndstoneMC/endstone/compare/v0.11.18...v0.11.19\n"
+  },
+  "source_symbol_tables": {
+    "linux": {
+      "path": "src/bedrock/symbols/linux.h",
+      "sha256_lf": "1b3a8bbdefb02702b4745f3ae3226ceeb6497967bea9cee90e33b4d0fd065e58"
+    },
+    "windows": {
+      "path": "src/bedrock/symbols/windows.h",
+      "sha256_lf": "aa61a7f18f7a18f4e927e118acae8a7339e88e4b074813b31954a3711d9fdd0e"
+    }
+  },
+  "server_metadata_url": "https://raw.githubusercontent.com/EndstoneMC/bedrock-server-data/v2/release/1.26.71/metadata.json",
+  "archive_checksums_verified": true,
+  "downloads": [
+    {
+      "filename": "bedrock-server-windows-1.26.71.1.zip",
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.71.1.zip",
+      "sha256": "eb4e3845b3d4bb31b4bbb520fa0c102e4106e2f94df3dd9b17dc57273d2d29ed",
+      "size_bytes": 92979311
+    },
+    {
+      "filename": "bedrock-server-linux-1.26.71.1.zip",
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.71.1.zip",
+      "sha256": "dfc2a3ff333d486442b774afac16ea1ef45bdb6f52bdd894add89573fbba2bb6",
+      "size_bytes": 102077898
+    },
+    {
+      "filename": "endstone-0.11.19-cp314-cp314-manylinux_2_31_x86_64.whl",
+      "url": "https://files.pythonhosted.org/packages/ce/4b/6ef4d51ef3ba862c2446f22846f78469d691e440cda549ea8690ae540b4d/endstone-0.11.19-cp314-cp314-manylinux_2_31_x86_64.whl",
+      "sha256": "b1cb961a8fb704eced22f497a3b34ced39aa87a54accc0f92ef73db43b78610a",
+      "size_bytes": 22175160
+    },
+    {
+      "filename": "endstone-0.11.19-cp314-cp314-win_amd64.whl",
+      "url": "https://files.pythonhosted.org/packages/ea/4d/21ea7cdcdeb1b6f4799fb33fd4ee53cbb369df9d4e0527b86f404e8373fd/endstone-0.11.19-cp314-cp314-win_amd64.whl",
+      "sha256": "8ab11e5a42f5c42529da95e4ec05ec7ba24114cc28f97ff8c6f8a44d07035113",
+      "size_bytes": 13436307
+    }
+  ]
+}

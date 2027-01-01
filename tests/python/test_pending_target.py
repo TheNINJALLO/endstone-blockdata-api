@@ -43,15 +43,15 @@ class PendingTargetTests(unittest.TestCase):
                     with zipfile.ZipFile(archive, "w") as zipped:
                         zipped.writestr(filename, header)
                     profile["server_files"][platform] = TARGET.inspect_archive(archive, platform)
-                    for version in (None, "0.11.16", "0.11.18", "0.12.0"):
+                    for version in (None, "0.11.16", "0.11.19", "0.12.0"):
                         report = TARGET.prepare(profile, archive, platform, version)
                         self.assertTrue(report["server_files_verified"])
                         self.assertFalse(report["native_adapter_qualified"])
-                        self.assertEqual(report["profile_endstone_version"], "0.11.18")
+                        self.assertEqual(report["profile_endstone_version"], "0.11.19")
                         self.assertTrue(report["remaining"])
                     # Listing a platform alone cannot release a pending target.
                     profile["qualified_platforms"] = [platform]
-                    self.assertFalse(TARGET.prepare(profile, archive, platform, "0.11.18")["native_adapter_qualified"])
+                    self.assertFalse(TARGET.prepare(profile, archive, platform, "0.11.19")["native_adapter_qualified"])
                     target_path = folder / "target.json"
                     target_path.write_text(json.dumps(profile), encoding="utf-8")
                     command = [
@@ -60,7 +60,7 @@ class PendingTargetTests(unittest.TestCase):
                     ]
                     prepared = subprocess.run(command, capture_output=True, text=True)
                     self.assertEqual(prepared.returncode, 0, prepared.stderr)
-                    self.assertEqual(json.loads(prepared.stdout)["selected_endstone_version"], "0.11.18")
+                    self.assertEqual(json.loads(prepared.stdout)["selected_endstone_version"], "0.11.19")
                     gated = subprocess.run(command + ["--require-native"], capture_output=True, text=True)
                     self.assertEqual(gated.returncode, 2, gated.stderr)
                     self.assertFalse(json.loads(gated.stdout)["native_adapter_qualified"])
